@@ -1,0 +1,58 @@
+===== ls -la ~ =====
+total 88
+drwxr-x--- 10 asuspriyanshu_singh asuspriyanshu_singh  4096 Dec  2 09:44 .
+drwxr-xr-x  3 root                root                 4096 Oct 31 14:40 ..
+-rw-------  1 asuspriyanshu_singh asuspriyanshu_singh 20657 Dec  4 15:32 .bash_history
+-rw-r--r--  1 asuspriyanshu_singh asuspriyanshu_singh   220 Oct 31 14:40 .bash_logout
+-rw-r--r--  1 asuspriyanshu_singh asuspriyanshu_singh  3771 Oct 31 14:40 .bashrc
+drwxr-x---  5 asuspriyanshu_singh asuspriyanshu_singh  4096 Dec  2 02:24 .cache
+drwxr-x---  4 asuspriyanshu_singh asuspriyanshu_singh  4096 Oct 31 17:46 .config
+-rw-r--r--  1 asuspriyanshu_singh asuspriyanshu_singh    90 Nov 14 12:57 .gitconfig
+-rw-------  1 asuspriyanshu_singh asuspriyanshu_singh    20 Dec  2 09:44 .lesshst
+drwx------  3 asuspriyanshu_singh asuspriyanshu_singh  4096 Oct 31 14:53 .local
+-rw-rw-r--  1 asuspriyanshu_singh asuspriyanshu_singh     0 Dec  5 05:02 .motd_shown
+-rw-r--r--  1 asuspriyanshu_singh asuspriyanshu_singh   807 Oct 31 14:40 .profile
+drwxr-xr-x  2 asuspriyanshu_singh asuspriyanshu_singh  4096 Oct 31 16:41 Downloads
+drwxr-xr-x  2 asuspriyanshu_singh asuspriyanshu_singh  4096 Oct 31 16:30 cse103_backups
+drwxr-xr-x  4 asuspriyanshu_singh asuspriyanshu_singh  4096 Nov 14 12:59 cse103_lab
+drwxr-xr-x  8 asuspriyanshu_singh asuspriyanshu_singh  4096 Dec  5 05:13 developer-portfolio
+drwxr-xr-x  4 asuspriyanshu_singh asuspriyanshu_singh  4096 Dec  2 10:16 python_class_assignment
+
+===== ps aux | head -10 =====
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24352 15364 ?        Ss   05:02   0:00 /sbin/init
+root           2  0.0  0.0   3820  2524 hvc0     Sl+  05:02   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   05:02   0:00 init-watcher
+root           7  0.4  0.0   4976  2856 hvc0     Sl+  05:02   0:04 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.2  50668 18156 ?        S<s  05:02   0:00 /usr/lib/systemd/systemd-journald
+systemd+      64  0.0  0.1  22304 14444 ?        Ss   05:02   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  35108 12308 ?        Ss   05:02   0:01 /usr/lib/systemd/systemd-udevd
+root         160  0.0  0.0   2888  2016 ?        Ss   05:02   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         161  0.0  0.0   4472  3092 ?        Ss   05:02   0:00 /usr/sbin/cron -f -P
+
+===== df -h =====
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.8G     0  3.8G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.8G  4.0K  3.8G   1% /mnt/wsl
+drivers         476G  295G  182G  62% /usr/lib/wsl/drivers
+/dev/sdd       1007G  2.0G  954G   1% /
+none            3.8G   36K  3.8G   1% /mnt/wslg
+none            3.8G     0  3.8G   0% /usr/lib/wsl/lib
+rootfs          3.8G  3.4M  3.8G   1% /init
+none            3.8G  544K  3.8G   1% /run
+none            3.8G     0  3.8G   0% /run/lock
+none            3.8G     0  3.8G   0% /run/shm
+none            3.8G  100K  3.8G   1% /mnt/wslg/versions.txt
+none            3.8G  100K  3.8G   1% /mnt/wslg/doc
+C:\             476G  295G  182G  62% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.8G     0  3.8G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           764M   12K  764M   1% /run/user/1000
+
+===== free -h =====
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       565Mi       6.8Gi       4.1Mi       275Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
