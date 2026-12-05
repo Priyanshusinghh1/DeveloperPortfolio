@@ -1,0 +1,25 @@
+====================================
+       SYSTEM INFORMATION REPORT
+====================================
+Name: Priyanshu Singh
+Roll Number: 2601010191
+Date: Sat Dec  5 05:45:33 UTC 2026
+
+CPU Model:
+Model name:                              AMD Ryzen 7 5800HS with Radeon Graphics
+
+CPU Cores:
+Core(s) per socket:                      8
+
+Total and Used Memory:
+               total        used        free      shared  buff/cache   available
+Mem:           7.5Gi       613Mi       6.7Gi       4.1Mi       308Mi       6.9Gi
+Swap:          2.0Gi          0B       2.0Gi
+
+Top 3 CPU Processes:
+    PID COMMAND         %CPU
+   1419 sysinfo.sh      16.6
+      7 init             0.2
+     86 systemd-udevd    0.0
+
+Report generated successfully.
